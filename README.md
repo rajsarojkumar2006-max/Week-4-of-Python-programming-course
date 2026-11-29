@@ -109,5 +109,5 @@ Average Salary = 51666.67
 
 ## Author
 
-**Raj Saroj**  
-BSc Data Science Student
+**Rajkumar Saroj**  
+
